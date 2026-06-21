@@ -1,0 +1,9 @@
+{
+  "name": "ai-research",
+  "version": "0.1.0",
+  "description": "並列マルチエージェントで業務調査と技術調査を行うスキル群（deep-research / game-tech-research）と、共有リサーチワーカー（web-researcher）。",
+  "author": {
+    "name": "HIDEAKI"
+  },
+  "keywords": ["research", "deep-research", "subagents", "parallel"]
+}

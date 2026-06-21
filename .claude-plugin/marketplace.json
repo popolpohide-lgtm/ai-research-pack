@@ -1,0 +1,13 @@
+{
+  "name": "ai-research-pack",
+  "owner": {
+    "name": "HIDEAKI"
+  },
+  "plugins": [
+    {
+      "name": "ai-research",
+      "source": "./",
+      "description": "並列マルチエージェント・リサーチスキル（業務調査＋技術調査）"
+    }
+  ]
+}
